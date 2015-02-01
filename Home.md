@@ -14,3 +14,5 @@ I tested it with Blender 2.73, and 2.69.0
 2. Click "install from file" and point Blender at the downloaded zip. The add-on would be installed in the "Mesh" categories.
 3. Activate the Mirror Vertex Groups addons from user preferences
 3. Save user preferences if you want to have it on at startup.
+
+![](https://github.com/LWH-21/blender-mirror-add-on/blob/master/install.png)
